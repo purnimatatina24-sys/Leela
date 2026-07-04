@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <title>FORM CSS</title>
+        <style>
+            .firstform{
+                border:5px solid  purple;
+                padding:20px;
+                margin:50px;
+            }
+            .firstlabel{
+                display:block;
+                
+
+            }
+            .firstinput{
+            display:block;
+            border:2px solid pink;
+            }
+            .firstinput:focus{
+                outline:2px solid purple;
+            }
+            .submitbutton{
+                display:block;
+                margin:10px;
+                background-color:purple;
+            }
+
+        </style>
+    </head>
+    <body>
+        <form class="firstform">
+            <label class="firstlabel">First Name</label>
+            <input type="text" class="firstinput">
+            <label class="firstlabel">Email</label>
+            <input type="email" class="firstinput">
+            <input type="submit" value="submit" class="submitbutton">
+        </form>
+    </body>
+</html>
